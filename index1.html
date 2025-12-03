@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Harshvardhan Torane — Portfolio</title>
+  <meta name="description" content="Harshvardhan Torane — Full Stack / Java / Spring Boot Developer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1720; /* dark-bg */
+      --card:#0b1116;
+      --muted:#9aa6b2;
+      --accent:#06b6d4; /* cyan */
+      --glass: rgba(255,255,255,0.03);
+      --glass-2: rgba(255,255,255,0.02);
+      --radius:14px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#071018 0%,#0b1420 100%);color:#e6eef3}
+    .container{max-width:1100px;margin:40px auto;padding:28px}
+
+    /* header */
+    .hero{display:flex;gap:20px;align-items:center}
+    .avatar{width:110px;height:110px;border-radius:16px;background:linear-gradient(135deg,#0b1220,#09202a);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:28px;color:var(--accent);box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+    .intro{flex:1}
+    .name{font-size:28px;font-weight:700;margin:0}
+    .roles{color:var(--muted);margin:6px 0}
+    .links{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+    .pill{background:var(--glass);padding:8px 12px;border-radius:999px;color:var(--muted);font-weight:600;text-decoration:none;border:1px solid rgba(255,255,255,0.02)}
+    .pill:hover{transform:translateY(-3px)}
+
+    /* layout */
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:24px;margin-top:28px}
+    @media(max-width:900px){.grid{grid-template-columns:1fr}.avatar{width:88px;height:88px;font-size:22px}.container{padding:18px}}
+
+    /* card */
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:var(--radius);border:1px solid rgba(255,255,255,0.03);box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+    h3{margin:0 0 12px 0}
+    p{color:var(--muted);line-height:1.5}
+
+    /* skills */
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .skill{background:var(--glass-2);padding:8px 10px;border-radius:8px;color:var(--muted);font-weight:600;border:1px solid rgba(255,255,255,0.02)}
+
+    /* projects */
+    .projects{display:grid;gap:14px}
+    .project{display:flex;flex-direction:column;padding:14px;border-radius:12px;background:linear-gradient(90deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));border:1px solid rgba(255,255,255,0.03)}
+    .project .title{display:flex;justify-content:space-between;align-items:center}
+    .project h4{margin:0}
+    .project p{margin:8px 0;color:var(--muted)}
+    .project .tech{font-size:13px;color:var(--muted)}
+    .btn-row{display:flex;gap:10px;margin-top:10px}
+    .btn{padding:8px 12px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--accent);text-decoration:none;font-weight:700}
+    .btn:hover{background:rgba(6,182,212,0.06)}
+
+    /* contact */
+    .contact-form{display:flex;flex-direction:column;gap:10px}
+    .input, textarea{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:10px;border-radius:8px;color:#e6eef3}
+    textarea{min-height:120px;resize:vertical}
+    .submit{background:linear-gradient(90deg,var(--accent),#00e0b8);border:none;color:#032028;padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer}
+
+    /* footer */
+    footer{margin-top:28px;color:var(--muted);font-size:14px;text-align:center}
+
+    /* small interactions */
+    .fade-up{transform:translateY(10px);opacity:0;transition:all 520ms cubic-bezier(.2,.9,.3,1)}
+    .fade-up.in{transform:none;opacity:1}
+
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero card fade-up" id="top">
+      <div class="avatar">HT</div>
+      <div class="intro">
+        <h1 class="name">Harshvardhan Torane</h1>
+        <div class="roles">
+          Full Stack Developer • Java Developer • Spring Boot Developer • Web Developer
+        </div>
+        <div class="links" aria-hidden>
+          <a class="pill" href="mailto:harshtorane.riyality@gmail.com">harshtorane.riyality@gmail.com</a>
+          <a class="pill" href="tel:+919096872945">+91 9096872945</a>
+          <a class="pill" href="https://github.com/HarshTorane" target="_blank" rel="noopener">GitHub</a>
+          <a class="pill" href="#projects">Projects</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="grid">
+      <!-- left column -->
+      <div>
+        <section class="card fade-up">
+          <h3>About Me</h3>
+          <p>I am a dedicated Full Stack Developer with hands-on experience in Java, Spring MVC / Spring Boot and building responsive web applications. I enjoy solving problems with clean code, building maintainable systems and learning new technologies.</p>
+        </section>
+
+        <section class="card fade-up" style="margin-top:16px;">
+          <h3>Projects</h3>
+          <div id="projects" class="projects">
+
+            <article class="project">
+              <div class="title">
+                <h4>Cricket Scorecard Management System</h4>
+                <span class="tech">Java • Spring Boot/MVC • JSP • MySQL</span>
+              </div>
+              <p>Dynamic web app to manage matches, teams and ball-by-ball scoring. Includes match scheduling, opening player selection and an admin panel for score management.</p>
+              <div class="btn-row">
+                <a class="btn" href="https://github.com/HarshTorane" target="_blank" rel="noopener">View Repo</a>
+                <a class="btn" href="#contact" onclick="document.getElementById('subject').value='Enquiry about Cricket Scorecard Project'">Contact Me</a>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="title">
+                <h4>Self Help Group Management System</h4>
+                <span class="tech">Java • Spring MVC • JSP • MySQL</span>
+              </div>
+              <p>Manages SHG member records, savings, loan tracking and meeting logs. Provides transactional reports and CRUD operations through a simple UI.</p>
+              <div class="btn-row">
+                <a class="btn" href="#" target="_blank" rel="noopener">View Repo</a>
+                <a class="btn" href="#contact" onclick="document.getElementById('subject').value='Enquiry about SHG Project'">Contact Me</a>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <section class="card fade-up" style="margin-top:16px;">
+          <h3>Skills</h3>
+          <div class="skills" aria-hidden>
+            <div class="skill">Java</div>
+            <div class="skill">Spring MVC / Spring Boot</div>
+            <div class="skill">JSP</div>
+            <div class="skill">HTML / CSS / JS</div>
+            <div class="skill">Bootstrap</div>
+            <div class="skill">MySQL</div>
+            <div class="skill">Git & GitHub</div>
+            <div class="skill">REST APIs</div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- right column -->
+      <aside>
+        <section class="card fade-up">
+          <h3>Contact</h3>
+          <form id="contact" class="contact-form" onsubmit="handleSubmit(event)">
+            <input class="input" id="name" type="text" placeholder="Your name" required />
+            <input class="input" id="email" type="email" placeholder="Your email" required />
+            <input class="input" id="subject" type="text" placeholder="Subject" />
+            <textarea id="message" placeholder="Message" required></textarea>
+            <button class="submit" type="submit">Send Message</button>
+          </form>
+          <p style="margin-top:12px;color:var(--muted);font-size:13px">Or email me directly: <a href="mailto:harshtorane.riyality@gmail.com" style="color:var(--accent);text-decoration:none">harshtorane.riyality@gmail.com</a></p>
+        </section>
+
+        <section class="card fade-up" style="margin-top:16px;">
+          <h3>Quick Info</h3>
+          <p class="tech">Location: Lohagaon, Maharashtra</p>
+          <p class="tech">Phone: +91 9096872945</p>
+          <p class="tech">GitHub: <a href="https://github.com/HarshTorane" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none">github.com/HarshTorane</a></p>
+        </section>
+      </aside>
+    </div>
+
+    <footer>
+      <p>© <span id="year"></span> Harshvardhan Torane — Built with ❤️ • Available for internships / projects</p>
+    </footer>
+  </main>
+
+  <script>
+    // small helper: reveal on load
+    document.addEventListener('DOMContentLoaded', ()=>{
+      document.querySelectorAll('.fade-up').forEach((el,i)=>{
+        setTimeout(()=>el.classList.add('in'), 110 + i*120);
+      });
+      document.getElementById('year').textContent = new Date().getFullYear();
+    });
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const subject = document.getElementById('subject').value.trim() || 'Portfolio enquiry';
+      const message = document.getElementById('message').value.trim();
+      if(!name || !email || !message){ alert('Please fill required fields'); return }
+
+      // Simple mailto fallback to open user's email client
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+      const mailto = `mailto:harshtorane.riyality@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
+      window.location.href = mailto;
+    }
+  </script>
+</body>
+</html>
